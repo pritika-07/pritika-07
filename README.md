@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=190&section=header&text=Hi%2C%20I%27m%20Pritika&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%26%20Engineering%20Undergraduate&descSize=15&descAlignY=60&descColor=d8d5ff" width="100%" alt="Purple and black header — Hi, I'm Pritika" />
+  <img src="assets/profile-header.svg" width="100%" alt="Hi, I'm Pritika — Computer Science and Engineering" />
 
   <p><em>Curious by nature. Learning by building.</em></p>
 
@@ -18,7 +18,7 @@
 
 I'm a Computer Science and Engineering undergraduate at **SRM Institute of Science and Technology**.
 
-I'm strengthening my programming and software development foundations, while exploring **AI/ML** and **visual computing**. I enjoy understanding how things work and learning through hands-on practice.
+I'm building my foundations in programming and software development, and exploring areas including **AI/ML** and **visual computing**. I'm especially interested in learning by building things and understanding how they work under the hood.
 
 ### 🛠️ Technologies
 
@@ -35,7 +35,11 @@ I'm strengthening my programming and software development foundations, while exp
 
 </div>
 
-Currently focusing on **Data Structures & Algorithms**, programming fundamentals, and building software more independently.
+### ✦ What I'm learning
+
+- Strengthening programming fundamentals and problem-solving.
+- Practising **Data Structures & Algorithms**.
+- Becoming more confident building software independently.
 
 ### ✦ Selected work
 
