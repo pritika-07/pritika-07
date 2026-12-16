@@ -1,24 +1,24 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:0d0d12,45:24243e,100:51436f&text=PRITIKA%20AGRAWAL&fontColor=f5f2ff&fontSize=48&font=Montserrat&fontAlignY=43&desc=COMPUTER%20SCIENCE%20%26%20ENGINEERING&descAlignY=65&descSize=13&fontColor=f5f2ff" width="100%" alt="Pritika Agrawal — Computer Science and Engineering" />
+# Hi, I'm Pritika
 
-  <p><i>Curious by nature. Learning by building.</i></p>
+**Computer Science & Engineering Undergraduate · SRMIST**
 
-  <a href="https://github.com/pritika-07">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/pritika-07?tab=repositories">Repositories</a>
+*Curious by nature. Learning by building.*
+
+[GitHub](https://github.com/pritika-07) · [Repositories](https://github.com/pritika-07?tab=repositories)
 
 </div>
 
 ---
 
-## About
+### About
 
 I'm a Computer Science and Engineering undergraduate at **SRM Institute of Science and Technology**.
 
-I'm building a strong foundation in programming and software development, with an interest in **AI/ML** and **visual computing**. I like understanding how things work, experimenting with ideas, and learning through hands-on projects.
+I'm strengthening my programming and software development foundations, while exploring **AI/ML** and **visual computing**. I enjoy understanding how things work and learning through hands-on practice.
 
-## Technologies
+### Technologies
 
 <div align="center">
 
@@ -26,26 +26,26 @@ I'm building a strong foundation in programming and software development, with a
 
 </div>
 
-Currently focusing on programming fundamentals, Data Structures & Algorithms, and becoming more confident building software independently.
+Currently focusing on **Data Structures & Algorithms**, programming fundamentals, and building software more independently.
 
-## Selected work
+### Selected work
 
-| Project | Description |
+| Repository | Description |
 |:--|:--|
 | [Portfolio](https://github.com/pritika-07/portfolio) | My personal portfolio website. |
 | [The-In-Between](https://github.com/pritika-07/The-In-Between) | A personal front-end project. |
 | [STEP Semester 3](https://github.com/pritika-07/Step_Semester_3) | Coursework and programming practice. |
 
-## Connect
+### Connect
 
 <div align="center">
 
-<a href="https://github.com/pritika-07">GitHub · @pritika-07</a>
+[GitHub · @pritika-07](https://github.com/pritika-07)
 
 </div>
 
 ---
 
 <div align="center">
-  <sub>One step at a time — learning, building, and getting better.</sub>
+  <sub>Learning, building, and getting better — one step at a time.</sub>
 </div>
