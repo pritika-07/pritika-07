@@ -1,59 +1,51 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:151515,50:24243e,100:302b63&text=Pritika%20Agrawal&fontColor=ffffff&fontSize=42&fontAlignY=45&desc=Computer%20Science%20Undergraduate&descAlignY=68&descSize=16" alt="Pritika Agrawal — Computer Science Undergraduate" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:0d0d12,45:24243e,100:51436f&text=PRITIKA%20AGRAWAL&fontColor=f5f2ff&fontSize=48&font=Montserrat&fontAlignY=43&desc=COMPUTER%20SCIENCE%20%26%20ENGINEERING&descAlignY=65&descSize=13&fontColor=f5f2ff" width="100%" alt="Pritika Agrawal — Computer Science and Engineering" />
 
-  <p>
-    <a href="https://github.com/pritika-07">
-      <img src="https://img.shields.io/badge/GitHub-pritika--07-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-    </a>
-    <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-5b5b8a?style=for-the-badge" alt="Learning and building" />
-  </p>
+  <p><i>Curious by nature. Learning by building.</i></p>
+
+  <a href="https://github.com/pritika-07">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/pritika-07?tab=repositories">Repositories</a>
 
 </div>
 
 ---
 
-### ✦ A little about me
+## About
 
 I'm a Computer Science and Engineering undergraduate at **SRM Institute of Science and Technology**.
 
-I'm building my foundations in programming and software development, while exploring **AI/ML** and **visual computing**. I enjoy learning by building things, asking how they work, and improving through hands-on practice.
+I'm building a strong foundation in programming and software development, with an interest in **AI/ML** and **visual computing**. I like understanding how things work, experimenting with ideas, and learning through hands-on projects.
 
-### ⟡ What I'm learning
+## Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/C++-learning-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ — learning" />
-  <img src="https://img.shields.io/badge/Python-learning-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python — learning" />
-  <img src="https://img.shields.io/badge/Java-learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java — learning" />
-  <img src="https://img.shields.io/badge/HTML5-learning-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML — learning" />
-  <img src="https://img.shields.io/badge/CSS3-learning-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS — learning" />
-  <img src="https://img.shields.io/badge/JavaScript-learning-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript — learning" />
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-practising-F05032?style=flat-square&logo=git&logoColor=white" alt="Git and GitHub — practising" />
-</p>
+<div align="center">
 
-- Data Structures and Algorithms
-- Programming fundamentals and problem solving
-- Web development fundamentals
-- Exploring applied AI and visual computing
+**C++** &nbsp; · &nbsp; **Python** &nbsp; · &nbsp; **Java** &nbsp; · &nbsp; **HTML** &nbsp; · &nbsp; **CSS** &nbsp; · &nbsp; **JavaScript** &nbsp; · &nbsp; **Git & GitHub**
 
-### ⌘ Selected work
+</div>
 
-| Repository | About |
-|---|---|
-| [Portfolio](https://github.com/pritika-07/portfolio) | My personal portfolio website — a work in progress. |
+Currently focusing on programming fundamentals, Data Structures & Algorithms, and becoming more confident building software independently.
+
+## Selected work
+
+| Project | Description |
+|:--|:--|
+| [Portfolio](https://github.com/pritika-07/portfolio) | My personal portfolio website. |
 | [The-In-Between](https://github.com/pritika-07/The-In-Between) | A personal front-end project. |
 | [STEP Semester 3](https://github.com/pritika-07/Step_Semester_3) | Coursework and programming practice. |
 
-### ↗ Find me
+## Connect
 
-<p>
-  <a href="https://github.com/pritika-07">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub profile" />
-  </a>
-</p>
+<div align="center">
+
+<a href="https://github.com/pritika-07">GitHub · @pritika-07</a>
+
+</div>
 
 ---
 
 <div align="center">
-  <sub>Learning one concept, building one project, and improving one step at a time.</sub>
+  <sub>One step at a time — learning, building, and getting better.</sub>
 </div>
