@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Pritika 👋
 
-<!--
-**pritika-07/pritika-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science and Engineering undergraduate at **SRM Institute of Science and Technology**.
 
-Here are some ideas to get you started:
+I'm building my foundations in programming and software development, and exploring areas including **AI/ML** and **visual computing**. I'm especially interested in learning by building things and understanding how they work under the hood.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+
+- Strengthening my programming fundamentals with **C++ and Python**
+- Practising **Data Structures and Algorithms**
+- Improving my **HTML, CSS and JavaScript** fundamentals
+- Exploring software development and applied AI concepts
+
+## Selected repositories
+
+- **[Portfolio](https://github.com/pritika-07/portfolio)** — My personal portfolio website; a work in progress.
+- **[The-In-Between](https://github.com/pritika-07/The-In-Between)** — A personal front-end project.
+- **[STEP Semester 3](https://github.com/pritika-07/Step_Semester_3)** — Coursework and programming practice.
+
+I'm keeping this profile as a record of what I'm learning, building and improving. More projects will be added as I develop and document them.
+
+## Find me
+
+- **GitHub:** [@pritika-07](https://github.com/pritika-07)
