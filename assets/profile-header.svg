@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090f"/>
+      <stop offset="52%" stop-color="#211a35"/>
+      <stop offset="100%" stop-color="#39285a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="18%" r="70%">
+      <stop offset="0%" stop-color="#8b70c9" stop-opacity=".32"/>
+      <stop offset="100%" stop-color="#8b70c9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="250" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="250" rx="18" fill="url(#glow)"/>
+  <path d="M0 205 C220 175 360 245 590 205 S970 170 1200 205" fill="none" stroke="#b9a4ed" stroke-opacity=".16" stroke-width="1.5"/>
+  <path d="M0 220 C250 190 410 250 650 218 S980 195 1200 220" fill="none" stroke="#b9a4ed" stroke-opacity=".10" stroke-width="1"/>
+  <text x="600" y="112" text-anchor="middle" fill="#f7f4ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="650" letter-spacing="1">Hi, I'm Pritika</text>
+  <text x="600" y="154" text-anchor="middle" fill="#d2c4f2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" letter-spacing="2">COMPUTER SCIENCE &amp; ENGINEERING</text>
+  <text x="600" y="187" text-anchor="middle" fill="#b9a8dc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="1">Curious by nature. Learning by building.</text>
+</svg>
